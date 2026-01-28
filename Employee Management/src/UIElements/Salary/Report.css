@@ -1,0 +1,206 @@
+/* Header Bar Container */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+/* Left Side (Title + Subtitle) */
+.header-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.report-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1f2d3d;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-top: 4px;
+}
+
+/* Right Side (Export Buttons) */
+.header-right {
+  display: flex;
+  gap: 10px;
+}
+
+.export-btn {
+  border: 1px solid #007bff;
+  background: #fff;
+  color: #007bff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.export-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Responsive behavior */
+@media (max-width: 600px) {
+  .header-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .header-right {
+    align-self: flex-end;
+  }
+}
+
+/* Tabs Container */
+.report-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  padding: 12px 16px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Tab Buttons */
+.tab-btn {
+  width: 100%;
+  background: #f6f8fa;
+  border: none;
+  color: #333;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.tab-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Active Tab */
+.tab-btn.active {
+  background: #007bff;
+  color: #fff;
+  box-shadow: 0 3px 6px rgba(0, 123, 255, 0.3);
+}
+
+/* Tab Content Area */
+.tab-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  min-height: 400px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .report-tabs {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tab-btn {
+    flex: 1 1 45%;
+    text-align: center;
+  }
+}
+
+.attend-fields {
+  display: flex;
+  gap: 10px;
+}
+
+/* Attendance Filter Fields */
+.attend-fields {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  background: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  /* responsive */
+}
+
+/* Label + Input Wrapper */
+.field-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 150px;
+}
+
+.field-group label {
+  font-size: 13px;
+  color: #444;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+/* Smaller Inputs */
+.field-group input,
+.field-group select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #333;
+  background: #f9f9f9;
+  transition: border 0.3s ease;
+  height: 34px;
+}
+
+.field-group input:focus,
+.field-group select:focus {
+  border-color: #007bff;
+  outline: none;
+  background: #fff;
+}
+
+/* Compact Apply Button */
+.apply-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  transition: background 0.3s ease;
+  height: 34px;
+  align-self: flex-end;
+}
+
+.apply-btn:hover {
+  background: #0056b3;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+  .attend-fields {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .apply-btn {
+    width: 100%;
+  }
+}

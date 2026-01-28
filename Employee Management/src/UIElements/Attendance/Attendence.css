@@ -1,0 +1,68 @@
+/* MONTH SELECT */
+.month-select {
+  padding: 6px;
+  border-radius: 4px;
+}
+
+/* STATS */
+.attendance-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  padding: 16px;
+  border-radius: 8px;
+  color: #fff;
+  text-align: center;
+}
+
+.stat-card.green { background: #16a34a; }
+.stat-card.red { background: #dc2626; }
+.stat-card.orange { background: #ea580c; }
+.stat-card.blue { background: #2563eb; }
+
+/* CALENDAR */
+.attendance-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.day-box {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  background: #f9fafb;
+}
+
+.day-number {
+  font-weight: bold;
+}
+
+.day-box.P { background: #dcfce7; }
+.day-box.A { background: #fee2e2; }
+.day-box.L { background: #ffedd5; }
+.day-box.Late { background: #dbeafe; }
+
+/* LEGEND */
+.attendance-legend {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.legend {
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.legend.P { background: #dcfce7; }
+.legend.A { background: #fee2e2; }
+.legend.L { background: #ffedd5; }
+.legend.Late { background: #dbeafe; }
